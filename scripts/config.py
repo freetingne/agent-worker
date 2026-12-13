@@ -201,8 +201,7 @@ def resolve_model_effort(args, is_review: bool) -> tuple[str, str]:
     if backend == "codex":
         return args.model or "", args.effort or ("high" if is_review else "medium")
     if backend == "claude":
-        return (args.model or ("opus" if is_review else "sonnet"),
-                args.effort or ("high" if is_review else "medium"))
+        return args.model or "opus", args.effort or ("high" if is_review else "medium")
     if backend == "qoder":
         return args.model or "Step-5", args.effort or ("high" if is_review else "medium")
     if backend == "devin":

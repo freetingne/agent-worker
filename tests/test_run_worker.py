@@ -900,7 +900,7 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(proc.returncode, 0, proc.stderr)
         self.assertEqual(self.read(outdir, "out.md"), "all done")
         self.assertEqual(self.read(outdir, "sid").strip(), "sess-c")
-        self.assertIn("[start] claude sonnet (medium)", proc.stdout)
+        self.assertIn("[start] claude opus (medium)", proc.stdout)
         self.assertIn("cost_usd=0.05", proc.stdout)
         self.assertIn("先看代码", proc.stdout)
         self.assertIn("[edit] a.py", proc.stdout)

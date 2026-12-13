@@ -99,7 +99,7 @@ Omit `-d` in either shell to use a new directory in the system temp folder. Open
 | Backend | Routine | Review |
 | --- | --- | --- |
 | `codex` | Codex built-in default when `-m` is omitted (currently flagship `gpt-6.3-astra`, `-e medium`) | `-e high` (pass `-m gpt-6.2-sol` when 500K context, lower quota, or `ultrafast` is preferred; reserve `-e ultra`/`-e persistent` for explicit requests) |
-| `claude` | `sonnet` (`-e medium`) | `opus` (`-e high`) |
+| `claude` | `opus` (`-e medium`) | `opus` (`-e high`) |
 | `qoder` | `Step-5` (`-e medium`) | `Step-5` (`-e high`; pass `-m MiniMax-M4` for heavy/high-stakes tasks) |
 | `kimi` | `-m` omitted → `default_model` from `~/.kimi-code/config.toml` | pass explicit `-m <alias>` |
 | `devin` | `swe-2-1-high` | `swe-2-1-high` (or pass explicit `-m <model>`) |
@@ -135,7 +135,7 @@ Claude and Qoder use `--setting-sources project,local --strict-mcp-config` to ke
 ### Execute a task
 
 ```bash
-python3 scripts/run_worker.py claude -C "$repo" -m sonnet -e medium <<'EOF'
+python3 scripts/run_worker.py claude -C "$repo" -m opus -e medium <<'EOF'
 <goal, known repro/errors/paths, verification expectations, and git stopping point>
 EOF
 ```

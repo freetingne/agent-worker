@@ -28,7 +28,7 @@ Delegate when an edit-test loop, independent review or plan critique will resolv
 | Backend | Normal run | `--review` |
 |---|---|---|
 | Codex | CLI default, medium | CLI default, high |
-| Claude | sonnet, medium | opus, high |
+| Claude | opus, medium | opus, high |
 | Qoder | Step-5, medium | Step-5, high |
 | MiniMax | mcode default, medium | mcode default, high |
 | Devin | swe-2-1-high | same |

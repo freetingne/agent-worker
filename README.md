@@ -99,7 +99,7 @@ py -3 .\agent-worker\scripts\run_worker.py codex -C 'C:\path\to\repo' '复现失
 | 后端 | 日常任务 | 评审任务 |
 | --- | --- | --- |
 | `codex` | 省略 `-m` 时使用本机 Codex 默认模型（当前旗舰为 `gpt-6.3-astra`，`-e medium`） | `-e high`（需要 500K 大上下文、更省额度或 `ultrafast` 时可显式 `-m gpt-6.2-sol`；`-e ultra`/`-e persistent` 仅在明确要求时启用） |
-| `claude` | `sonnet`（`-e medium`） | `opus`（`-e high`） |
+| `claude` | `opus`（`-e medium`） | `opus`（`-e high`） |
 | `qoder` | `Step-5`（`-e medium`） | `Step-5`（`-e high`，重型/高风险任务可显式 `-m MiniMax-M4`） |
 | `kimi` | 省略 `-m` 时读取 `~/.kimi-code/config.toml` 的 `default_model` | 显式传 `-m <alias>` |
 | `devin` | `swe-2-1-high` | `swe-2-1-high`（或显式传 `-m <model>`） |
@@ -135,7 +135,7 @@ Claude 和 Qoder 通过 `--setting-sources project,local --strict-mcp-config` �
 ### 执行任务
 
 ```bash
-python3 scripts/run_worker.py claude -C "$repo" -m sonnet -e medium <<'EOF'
+python3 scripts/run_worker.py claude -C "$repo" -m opus -e medium <<'EOF'
 <目标、已知复现步骤/错误/路径、验证期望、提交停止点>
 EOF
 ```

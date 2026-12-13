@@ -23,7 +23,7 @@ Only Codex supports `--skip-git-repo-check` outside Git. Custom and native revie
 
 ## Claude and Qoder
 
-Claude defaults to `sonnet` and switches to `opus` for review. Qoder defaults to `Step-5` and also accepts `-m MiniMax-M4` for heavy tasks. Both default to medium effort and high for review.
+Claude defaults to `opus` (e.g. `claude-opus-5-5`; pass `-m sonnet` for lighter tasks or `-m fable` for flagship escalation). Qoder defaults to `Step-5` and also accepts `-m MiniMax-M4` for heavy tasks. Both default to medium effort and high for review.
 
 ## Kimi and Devin
 
